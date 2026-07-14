@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u8026\u9053\\\u4E32\u53E3\u901A\u4FE1\\\u4E32\u53E3\u901A\u4FE1\u8C03\u8BD5\\WindowsFormsApp1 - \u526F\u672C\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C26B317F-F5F0-4571-8641-73896F8CADCF}|WindowsFormsApp1\\WindowsFormsApp1.csproj|d:\\\u8026\u9053\\\u4E32\u53E3\u901A\u4FE1\\\u4E32\u53E3\u901A\u4FE1\u8C03\u8BD5\\windowsformsapp1 - \u526F\u672C\\windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C26B317F-F5F0-4571-8641-73896F8CADCF}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C26B317F-F5F0-4571-8641-73896F8CADCF}|WindowsFormsApp1\\WindowsFormsApp1.csproj|d:\\\u8026\u9053\\\u4E32\u53E3\u901A\u4FE1\\\u4E32\u53E3\u901A\u4FE1\u8C03\u8BD5\\windowsformsapp1 - \u526F\u672C\\windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C26B317F-F5F0-4571-8641-73896F8CADCF}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C26B317F-F5F0-4571-8641-73896F8CADCF}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\\u8026\u9053\\\u4E32\u53E3\u901A\u4FE1\\\u4E32\u53E3\u901A\u4FE1\u8C03\u8BD5\\WindowsFormsApp1 - \u526F\u672C\\windowsformsapp1\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C26B317F-F5F0-4571-8641-73896F8CADCF}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C26B317F-F5F0-4571-8641-73896F8CADCF}|WindowsFormsApp1\\WindowsFormsApp1.csproj|D:\\\u8026\u9053\\\u4E32\u53E3\u901A\u4FE1\\\u4E32\u53E3\u901A\u4FE1\u8C03\u8BD5\\WindowsFormsApp1 - \u526F\u672C\\windowsformsapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C26B317F-F5F0-4571-8641-73896F8CADCF}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\\u8026\u9053\\\u4E32\u53E3\u901A\u4FE1\\\u4E32\u53E3\u901A\u4FE1\u8C03\u8BD5\\WindowsFormsApp1 - \u526F\u672C\\WindowsFormsApp1\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Form1.cs",
+              "ToolTip": "D:\\\u8026\u9053\\\u4E32\u53E3\u901A\u4FE1\\\u4E32\u53E3\u901A\u4FE1\u8C03\u8BD5\\WindowsFormsApp1 - \u526F\u672C\\WindowsFormsApp1\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "WindowsFormsApp1\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T01:49:54.045Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\\u8026\u9053\\\u4E32\u53E3\u901A\u4FE1\\\u4E32\u53E3\u901A\u4FE1\u8C03\u8BD5\\WindowsFormsApp1 - \u526F\u672C\\WindowsFormsApp1\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Form1.Designer.cs",
+              "ToolTip": "D:\\\u8026\u9053\\\u4E32\u53E3\u901A\u4FE1\\\u4E32\u53E3\u901A\u4FE1\u8C03\u8BD5\\WindowsFormsApp1 - \u526F\u672C\\WindowsFormsApp1\\Form1.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Form1.Designer.cs",
+              "ViewState": "AgIAAJcCAAAAAAAAAAAWwOUCAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T09:14:53.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u8026\u9053\\\u4E32\u53E3\u901A\u4FE1\\\u4E32\u53E3\u901A\u4FE1\u8C03\u8BD5\\WindowsFormsApp1 - \u526F\u672C\\WindowsFormsApp1\\Program.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Program.cs",
+              "ToolTip": "D:\\\u8026\u9053\\\u4E32\u53E3\u901A\u4FE1\\\u4E32\u53E3\u901A\u4FE1\u8C03\u8BD5\\WindowsFormsApp1 - \u526F\u672C\\WindowsFormsApp1\\Program.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T09:14:45.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\\u8026\u9053\\\u4E32\u53E3\u901A\u4FE1\\\u4E32\u53E3\u901A\u4FE1\u8C03\u8BD5\\WindowsFormsApp1 - \u526F\u672C\\WindowsFormsApp1\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Form1.cs",
+              "ToolTip": "D:\\\u8026\u9053\\\u4E32\u53E3\u901A\u4FE1\\\u4E32\u53E3\u901A\u4FE1\u8C03\u8BD5\\WindowsFormsApp1 - \u526F\u672C\\WindowsFormsApp1\\Form1.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Form1.cs",
+              "ViewState": "AgIAADMBAAAAAAAAAAAswEkBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T09:14:02.882Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

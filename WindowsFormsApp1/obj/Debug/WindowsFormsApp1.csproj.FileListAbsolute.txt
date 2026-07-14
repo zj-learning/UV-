@@ -1,0 +1,30 @@
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.IO.Ports.dll
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.IO.Ports.xml
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsF.A1EEDF9B.Up2Date
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Guna.UI2.dll
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1 - 副本\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1 - 副本\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1 - 副本\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1 - 副本\WindowsFormsApp1\bin\Debug\Guna.UI2.dll
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1 - 副本\WindowsFormsApp1\bin\Debug\System.IO.Ports.dll
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1 - 副本\WindowsFormsApp1\bin\Debug\System.IO.Ports.xml
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1 - 副本\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1 - 副本\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1 - 副本\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1 - 副本\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1 - 副本\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1 - 副本\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1 - 副本\WindowsFormsApp1\obj\Debug\WindowsF.A1EEDF9B.Up2Date
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1 - 副本\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+D:\耦道\串口通信\串口通信调试\WindowsFormsApp1 - 副本\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
